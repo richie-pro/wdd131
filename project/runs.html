@@ -6,9 +6,11 @@
   <meta name="description" content="Find pickup basketball runs and connect with players in Bulawayo.">
   <meta name="author" content="Richie Mpofu">
   <title>Bulawayo Hoops | Runs</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=optional" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="styles/base.css">
 </head>
 <body>
@@ -23,17 +25,54 @@
 
   <main>
     <h1>Pickup Basketball Runs</h1>
+    <div class="feature-grid">
+      <section>
+        <h2>Find a Run</h2>
+        <p>Discover pickup games around Bulawayo and find a time and place to play.</p>
+      </section>
+      <section>
+        <h2>Upcoming Runs</h2>
+        <p>Check back for community game details, including the venue and start time.</p>
+      </section>
+      <section>
+        <h2>Before You Play</h2>
+        <p>Bring water, respect the players and court, and help make the game welcoming for everyone.</p>
+        <figure>
+          <img class="action-photo" src="images/courts/action-air-force.webp" srcset="images/courts/action-air-force-480.webp 320w, images/courts/action-air-force.webp 639w" sizes="(min-width: 75rem) 21.5rem, (min-width: 48rem) calc((100vw - 8rem) / 3), calc(100vw - 5rem)" alt="U.S. Air Force Academy player takes a layup during a game against UNLV; illustrative action photo" width="639" height="960" loading="lazy">
+          <figcaption class="photo-credit">Photo by Senior Airman Daniel Hughes, U.S. Air Force (public domain). <a href="https://commons.wikimedia.org/wiki/File:Air_Force_at_UNLV_men%27s_basketball_action,_Jan._12,_2013.jpg">Source and details</a>. Illustrative, not a local event.</figcaption>
+        </figure>
+      </section>
+    </div>
     <section>
-      <h2>Find a Run</h2>
-      <p>Discover pickup games around Bulawayo and find a time and place to play.</p>
+      <h2>Check In to a Run</h2>
+      <p>Save your check-in in this browser. Check-ins are not shared with other visitors.</p>
+      <form id="checkin-form" class="checkin-form">
+        <label for="player-name">Player name</label>
+        <input type="text" id="player-name" name="playerName" autocomplete="name" maxlength="60" required>
+
+        <label for="court">Court</label>
+        <select id="court" name="court" required>
+          <option value="" selected disabled>Choose a court</option>
+          <option value="Khanyisile">Khanyisile</option>
+          <option value="Luveve Community Court">Luveve Community Court</option>
+          <option value="Nkulumane Court">Nkulumane Court</option>
+          <option value="Tshabalala Court">Tshabalala Court</option>
+          <option value="Mpopoma Court">Mpopoma Court</option>
+          <option value="Emganwini Court">Emganwini Court</option>
+          <option value="Pelandaba Court">Pelandaba Court</option>
+          <option value="Hillside Court">Hillside Court</option>
+        </select>
+
+        <label for="run-time">Run date and time</label>
+        <input type="datetime-local" id="run-time" name="time" required>
+
+        <button type="submit">Save Check-In</button>
+      </form>
+      <p id="check-in-status" role="status" aria-live="polite"></p>
     </section>
     <section>
-      <h2>Upcoming Runs</h2>
-      <p>Check back for community game details, including the venue and start time.</p>
-    </section>
-    <section>
-      <h2>Before You Play</h2>
-      <p>Bring water, respect the players and court, and help make the game welcoming for everyone.</p>
+      <h2>Saved Check-Ins</h2>
+      <ul id="runs-list" class="runs-list" aria-live="polite"></ul>
     </section>
   </main>
 
@@ -41,5 +80,6 @@
     <p>© 2026 Bulawayo Hoops</p>
     <p><a href="references.html">References</a></p>
   </footer>
+  <script src="scripts/main.js" defer></script>
 </body>
 </html>

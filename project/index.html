@@ -6,9 +6,11 @@
   <meta name="description" content="Discover basketball courts, pickup games, and community in Bulawayo.">
   <meta name="author" content="Richie Mpofu">
   <title>Bulawayo Hoops | Home</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=optional" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="styles/base.css">
 </head>
 <body>
@@ -23,23 +25,30 @@
 
   <main>
     <h1>Find a Court. Join a Run.</h1>
-    <section>
-      <h2>Welcome to Bulawayo Hoops</h2>
-      <p>Find local basketball courts, connect with other players, and discover pickup games around Bulawayo.</p>
-    </section>
-    <section>
-      <h2>Explore Local Courts</h2>
-      <p>Browse courts around the city and find a place to play.</p>
-    </section>
-    <section>
-      <h2>Join the Community</h2>
-      <p>Find a pickup run and meet players who share your love of basketball.</p>
-    </section>
+    <figure class="action-feature">
+      <img class="action-photo" src="images/courts/action-kabul.webp" srcset="images/courts/action-kabul-480.webp 480w, images/courts/action-kabul.webp 960w" sizes="(max-width: 50rem) calc(100vw - 2rem), 48rem" alt="Afghan women playing a basketball exhibition game in Kabul; illustrative action photo" width="960" height="636" loading="lazy">
+      <figcaption class="photo-credit">Photo by Sgt. Catherine Threat, public domain. <a href="https://commons.wikimedia.org/wiki/File:Basketball_exhibition_game_as_part_of_the_International_Youth_Day_celebration_in_Kabul.jpg">Source and details</a>. Illustrative, not a local event.</figcaption>
+    </figure>
+    <div class="feature-grid">
+      <section>
+        <h2>Welcome to Bulawayo Hoops</h2>
+        <p>Find local basketball courts, connect with other players, and discover pickup games around Bulawayo.</p>
+      </section>
+      <section>
+        <h2>Explore Local Courts</h2>
+        <p>Browse courts around the city and find a place to play.</p>
+      </section>
+      <section>
+        <h2>Join the Community</h2>
+        <p>Find a pickup run and meet players who share your love of basketball.</p>
+      </section>
+    </div>
   </main>
 
   <footer>
     <p>© 2026 Bulawayo Hoops</p>
     <p><a href="references.html">References</a></p>
   </footer>
+  <script src="scripts/main.js" defer></script>
 </body>
 </html>

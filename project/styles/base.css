@@ -62,8 +62,13 @@ a:hover {
 
 a:focus-visible {
   border-radius: 0.15rem;
-  outline: 3px solid var(--orange);
+  outline: 3px solid var(--court-blue);
   outline-offset: 3px;
+}
+
+header a:focus-visible,
+footer a:focus-visible {
+  outline-color: var(--orange);
 }
 
 header {
@@ -115,7 +120,7 @@ nav a[aria-current="page"] {
 
 main {
   width: 100%;
-  max-width: 48rem;
+  max-width: 72rem;
   flex: 1;
   margin: 0 auto;
   padding: 1rem;
@@ -129,6 +134,160 @@ section {
   border-radius: 0.4rem;
   background: var(--white);
   box-shadow: 0 2px 10px rgb(24 50 74 / 8%);
+}
+
+.feature-grid,
+.court-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.feature-grid > section {
+  margin: 0;
+}
+
+.court-card {
+  overflow: hidden;
+  border: 1px solid rgb(24 50 74 / 20%);
+  border-radius: 0.4rem;
+  background: var(--white);
+}
+
+.court-card figure {
+  margin: 0;
+}
+
+.court-card img,
+.action-photo {
+  display: block;
+  width: 100%;
+  height: 13rem;
+  object-fit: cover;
+  background: var(--cream);
+}
+
+.court-card figcaption,
+.photo-credit {
+  padding: 0.5rem 0.75rem;
+  color: var(--charcoal);
+  font-size: 0.8rem;
+}
+
+.court-card-content {
+  padding: 1rem;
+}
+
+.court-card h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+}
+
+.court-card p {
+  margin-bottom: 0.4rem;
+}
+
+.action-feature {
+  max-width: 48rem;
+  margin: 1rem auto 1.5rem;
+  overflow: hidden;
+  border: 1px solid rgb(24 50 74 / 20%);
+  border-radius: 0.4rem;
+  background: var(--white);
+}
+
+.action-feature .action-photo {
+  height: auto;
+  max-height: 24rem;
+  object-position: center 35%;
+}
+
+.action-feature .photo-credit {
+  margin: 0;
+}
+
+.filter-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0.5rem;
+}
+
+button {
+  min-height: 2.75rem;
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-radius: 0.3rem;
+  color: var(--white);
+  background: var(--court-blue);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+button:hover {
+  color: var(--charcoal);
+  background: var(--orange);
+}
+
+button[aria-pressed="true"] {
+  color: var(--white);
+  background: var(--navy);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--court-blue);
+  outline-offset: 2px;
+}
+
+#filter-status {
+  min-height: 1.6em;
+  margin-bottom: 0.75rem;
+}
+
+.checkin-form {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 32rem;
+}
+
+.checkin-form label {
+  margin-top: 0.5rem;
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.checkin-form input,
+.checkin-form select {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.6rem;
+  border: 1px solid rgb(24 50 74 / 40%);
+  border-radius: 0.3rem;
+  color: var(--charcoal);
+  background: var(--white);
+  font: inherit;
+}
+
+.checkin-form button {
+  justify-self: start;
+  margin-top: 0.75rem;
+}
+
+#check-in-status {
+  margin-top: 0.75rem;
+}
+
+.runs-list {
+  display: grid;
+  gap: 0.75rem;
+  padding-left: 1.5rem;
+}
+
+.runs-list li {
+  padding-left: 0.25rem;
 }
 
 footer {
@@ -177,5 +336,12 @@ footer a:hover {
     justify-content: space-between;
     padding: 1rem max(1.5rem, calc((100% - 72rem) / 2));
     text-align: left;
+  }
+}
+
+@media (min-width: 768px) {
+  .feature-grid,
+  .court-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

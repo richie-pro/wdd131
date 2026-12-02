@@ -6,9 +6,11 @@
   <meta name="description" content="Explore basketball courts and places to play in Bulawayo.">
   <meta name="author" content="Richie Mpofu">
   <title>Bulawayo Hoops | Courts</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=optional" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="styles/base.css">
 </head>
 <body>
@@ -24,16 +26,15 @@
   <main>
     <h1>Basketball Courts in Bulawayo</h1>
     <section>
-      <h2>Find a Court</h2>
-      <p>Explore local places to play and find a court that suits your next game.</p>
-    </section>
-    <section>
-      <h2>Court Directory</h2>
-      <p>Discover court locations, facilities, and useful notes for players.</p>
-    </section>
-    <section>
-      <h2>Playing at a New Court</h2>
-      <p>Be respectful of other players, share the court, and help keep each game welcoming.</p>
+      <h2 id="court-directory-heading">Court Directory</h2>
+      <p>These example listings and illustrative photos are for layout demonstration. Confirm court names, access, and facilities locally before visiting.</p>
+      <div class="filter-controls" role="group" aria-label="Filter courts by access">
+        <button type="button" data-filter="All" aria-pressed="true">All</button>
+        <button type="button" data-filter="Public" aria-pressed="false">Public</button>
+        <button type="button" data-filter="Private" aria-pressed="false">Private</button>
+      </div>
+      <p id="filter-status" aria-live="polite"></p>
+      <div id="court-list" class="court-grid" aria-labelledby="court-directory-heading"></div>
     </section>
   </main>
 
@@ -41,5 +42,6 @@
     <p>© 2026 Bulawayo Hoops</p>
     <p><a href="references.html">References</a></p>
   </footer>
+  <script src="scripts/main.js" defer></script>
 </body>
 </html>
