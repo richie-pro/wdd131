@@ -27,25 +27,35 @@
 
     <section>
       <h2>Site Purpose</h2>
-      <p>Bulawayo Hoops will help players discover local basketball courts, learn pickup-game etiquette, and check in to planned runs.</p>
+      <p>Bulawayo Hoops is an informational project demo for browsing example basketball courts, finding basic pickup-play reminders, and recording a run check-in in the current browser.</p>
       <ul>
-        <li>A searchable court directory with locations, facilities, and local notes.</li>
-        <li>Clear pickup etiquette covering fairness, safety, and game rotation.</li>
-        <li>Interactive run check-ins that show who is attending and what a player needs to bring.</li>
+        <li>A court directory with example neighborhoods, access types, hoop status, and peak times, filterable by public or private access. Listings are unverified examples and do not provide directions.</li>
+        <li>A short “Before You Play” reminder to bring water and respect players and the court; it is not a full etiquette or safety guide.</li>
+        <li>A run check-in form for a player name, court, and date/time. Check-ins are saved only in that browser and are not shared with other visitors; no verified upcoming-run schedule is currently published.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Current Page Structure</h2>
+      <ul>
+        <li><strong>Home:</strong> An introductory heading and illustrative basketball photo, followed by cards linking to the court directory and runs pages.</li>
+        <li><strong>Courts:</strong> Eight example listings with access filters. Names, facilities, and schedules should be confirmed locally; most court photos are illustrative rather than local.</li>
+        <li><strong>Runs:</strong> Introductory cards, a brief play reminder, and a browser-only check-in form with a saved-check-ins list.</li>
+        <li><strong>References:</strong> Photo sources, licenses, and project-provided image notes.</li>
       </ul>
     </section>
 
     <section>
       <h2>User Scenarios</h2>
       <dl class="scenarios">
-        <dt>Where can I find an outdoor court near my neighbourhood?</dt>
-        <dd>The court directory will provide locations, neighbourhoods, court features, and practical directions.</dd>
+        <dt>How can I browse example courts and filter by access?</dt>
+        <dd>The Courts page lists sample neighborhoods, access, hoop status, and peak times, with All, Public, and Private filters. Visitors should verify details locally because the listings are examples.</dd>
 
-        <dt>How do I join or organize a pickup run?</dt>
-        <dd>Run listings will show the venue and time, while check-ins will let players announce attendance and share extra details.</dd>
+        <dt>How can I record a run check-in on this device?</dt>
+        <dd>The Runs page accepts a player name, court, and date/time, then saves and displays the check-in in the current browser. It does not publish attendance to other visitors.</dd>
 
-        <dt>What rules should I follow at a new court?</dt>
-        <dd>A pickup etiquette guide will answer common questions about calling next, rotations, skill levels, equipment, and respect.</dd>
+        <dt>What should I remember before playing?</dt>
+        <dd>The Runs page gives a brief reminder to bring water and respect the players and court.</dd>
       </dl>
     </section>
 
@@ -90,7 +100,7 @@
         </article>
         <article>
           <h3 class="type-label">Body font: Roboto, regular</h3>
-          <p>Bulawayo Hoops makes it easier for local players to discover courts, organize games, and build a welcoming basketball community.</p>
+          <p>Bulawayo Hoops helps players browse example court listings, find basic play reminders, and record a check-in in their browser.</p>
         </article>
       </div>
     </section>
@@ -103,10 +113,10 @@
           <div class="wireframe mobile-wireframe" role="img" aria-label="Mobile page wireframe">
             <div class="wire-block header-block">Header &amp; logo</div>
             <div class="wire-block nav-block">Navigation menu</div>
-            <div class="wire-block hero-block">Featured run / headline</div>
-            <div class="wire-block content-block">Court directory</div>
-            <div class="wire-block content-block">Pickup etiquette</div>
-            <div class="wire-block content-block">Community check-ins</div>
+            <div class="wire-block hero-block">Headline &amp; illustrative basketball photo</div>
+            <div class="wire-block content-block">Welcome card</div>
+            <div class="wire-block content-block">Explore courts card / link</div>
+            <div class="wire-block content-block">Join community card / link</div>
             <div class="wire-block footer-block">Footer</div>
           </div>
         </article>
@@ -115,12 +125,12 @@
           <h3>Desktop - index.html</h3>
           <div class="wireframe desktop-wireframe" role="img" aria-label="Desktop page wireframe">
             <div class="wire-block header-block">Header, logo &amp; full navigation</div>
-            <div class="wire-block hero-block">Featured run / headline</div>
+            <div class="wire-block hero-block">Headline &amp; illustrative basketball photo</div>
             <div class="wire-columns">
-              <div class="wire-block content-block">Court directory</div>
-              <div class="wire-block content-block">Pickup etiquette</div>
+              <div class="wire-block content-block">Welcome card</div>
+              <div class="wire-block content-block">Explore courts card / link</div>
+              <div class="wire-block content-block">Join community card / link</div>
             </div>
-            <div class="wire-block content-block">Community check-ins</div>
             <div class="wire-block footer-block">Footer</div>
           </div>
         </article>
