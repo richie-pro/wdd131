@@ -5,16 +5,16 @@ const bulawayoCourts = [
     access: "Public",
     hoopStatus: "Good nets",
     peakTimes: "Weekdays 16:00",
-    image: "images/courts/court-amplus.webp",
-    imageSmall: "images/courts/court-amplus-480.webp",
-    imageSmallWidth: 360,
-    imageWidth: 720,
-    imageHeight: 960,
-    imageAlt: "Outdoor basketball court at sunset at Amplus Academy, Las Vegas; illustrative photo",
-    imageCredit: "Alyssiui, CC0",
-    imageSource: "https://commons.wikimedia.org/wiki/File:Amplus_Basketball_Court_-_October_2023.jpg",
-    license: "CC0",
-    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+    image: "images/courts/khanyisile.webp",
+    imageSmall: "images/courts/khanyisile-400.webp",
+    imageSmallWidth: 400,
+    imageWidth: 600,
+    imageHeight: 750,
+    imageAlt: "Basketball court at Khanyisile in Mzilikazi, Bulawayo; photo provided for this project",
+    imageCredit: "Provided by the project author",
+    imageSource: "references.html#project-provided-images",
+    license: "Project-provided photo",
+    licenseUrl: "references.html#project-provided-images"
   },
   {
     name: "Luveve Community Court",
@@ -56,16 +56,14 @@ const bulawayoCourts = [
     access: "Public",
     hoopStatus: "Good nets",
     peakTimes: "Weekdays 17:00",
-    image: "images/courts/court-amplus.webp",
-    imageSmall: "images/courts/court-amplus-480.webp",
-    imageSmallWidth: 360,
-    imageWidth: 720,
-    imageHeight: 960,
-    imageAlt: "Outdoor basketball court at sunset at Amplus Academy, Las Vegas; illustrative photo",
-    imageCredit: "Alyssiui, CC0",
-    imageSource: "https://commons.wikimedia.org/wiki/File:Amplus_Basketball_Court_-_October_2023.jpg",
-    license: "CC0",
-    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+    image: "images/courts/tshabalala.webp",
+    imageWidth: 294,
+    imageHeight: 220,
+    imageAlt: "Players on an indoor basketball court; photo provided for this project",
+    imageCredit: "Provided by the project author",
+    imageSource: "references.html#project-provided-images",
+    license: "Project-provided photo",
+    licenseUrl: "references.html#project-provided-images"
   },
   {
     name: "Mpopoma Court",
@@ -73,14 +71,14 @@ const bulawayoCourts = [
     access: "Public",
     hoopStatus: "Net condition unverified",
     peakTimes: "Weekends 15:00",
-    image: "images/courts/court-krc.webp",
-    imageSmall: "images/courts/court-krc-480.webp",
+    image: "images/courts/court-bancroft.webp",
+    imageSmall: "images/courts/court-bancroft-480.webp",
     imageSmallWidth: 480,
     imageWidth: 960,
-    imageHeight: 443,
-    imageAlt: "Basketball court at K Ramakrishnan College of Engineering, India; illustrative photo",
-    imageCredit: "SamuelDutta, CC BY 4.0 (cropped and resized)",
-    imageSource: "https://commons.wikimedia.org/wiki/File:Basketball_Court_at_K_Ramakrishnan_College_of_Engineering.jpg",
+    imageHeight: 640,
+    imageAlt: "Outdoor basketball court at Bancroft Park, Michigan; illustrative photo",
+    imageCredit: "Aenet, CC BY 4.0 (resized)",
+    imageSource: "https://commons.wikimedia.org/wiki/File:Bancroft_Park_Basketball_Court_and_Hoop_1.jpg",
     license: "CC BY 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by/4.0/"
   },
@@ -90,23 +88,6 @@ const bulawayoCourts = [
     access: "Private",
     hoopStatus: "Good nets",
     peakTimes: "Weekdays 16:00",
-    image: "images/courts/court-marsiling.webp",
-    imageSmall: "images/courts/court-marsiling-480.webp",
-    imageSmallWidth: 480,
-    imageWidth: 960,
-    imageHeight: 720,
-    imageAlt: "Covered public basketball court at Marsiling Rise, Singapore; illustrative photo",
-    imageCredit: "Wzhkevin, CC BY-SA 4.0 (cropped and resized)",
-    imageSource: "https://commons.wikimedia.org/wiki/File:Covered_public_basketball_court_at_Marsiling_Rise,_Singapore.jpg",
-    license: "CC BY-SA 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
-  },
-  {
-    name: "Pelandaba Court",
-    location: "Pelandaba",
-    access: "Public",
-    hoopStatus: "Net condition unverified",
-    peakTimes: "Weekends 09:00",
     image: "images/courts/court-amplus.webp",
     imageSmall: "images/courts/court-amplus-480.webp",
     imageSmallWidth: 360,
@@ -119,21 +100,38 @@ const bulawayoCourts = [
     licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
+    name: "Pelandaba Court",
+    location: "Pelandaba",
+    access: "Public",
+    hoopStatus: "Net condition unverified",
+    peakTimes: "Weekends 09:00",
+    image: "images/courts/court-jamia-sports.webp",
+    imageSmall: "images/courts/court-jamia-sports-480.webp",
+    imageSmallWidth: 480,
+    imageWidth: 960,
+    imageHeight: 1280,
+    imageAlt: "Basketball court inside Jamia Millia Islamia Sports Complex, India; illustrative photo",
+    imageCredit: "Wiki1957BOY, CC BY-SA 4.0 (resized)",
+    imageSource: "https://commons.wikimedia.org/wiki/File:Basketball_Court_at_Jamia_Millia_Islamia_Sports_Complex_4.jpg",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
     name: "Hillside Court",
     location: "Hillside",
     access: "Public",
     hoopStatus: "Good nets",
     peakTimes: "Weekdays 17:30",
-    image: "images/courts/court-krc.webp",
-    imageSmall: "images/courts/court-krc-480.webp",
+    image: "images/courts/court-jamia.webp",
+    imageSmall: "images/courts/court-jamia-480.webp",
     imageSmallWidth: 480,
     imageWidth: 960,
-    imageHeight: 443,
-    imageAlt: "Basketball court at K Ramakrishnan College of Engineering, India; illustrative photo",
-    imageCredit: "SamuelDutta, CC BY 4.0 (cropped and resized)",
-    imageSource: "https://commons.wikimedia.org/wiki/File:Basketball_Court_at_K_Ramakrishnan_College_of_Engineering.jpg",
-    license: "CC BY 4.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/4.0/"
+    imageHeight: 720,
+    imageAlt: "Basketball court at Jamia Millia Islamia in New Delhi, India; illustrative photo",
+    imageCredit: "Wiki1957BOY, CC BY-SA 4.0 (resized)",
+    imageSource: "https://commons.wikimedia.org/wiki/File:Basketball_Court,_Jamia_Millia_Islamia,_New_Delhi.jpg",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ];
 
@@ -144,24 +142,30 @@ function renderCourts(courtsArray) {
     return;
   }
 
-  courtContainer.innerHTML = courtsArray.map((court) => `
-    <article class="court-card">
-      <figure>
-        <img src="${court.image}" srcset="${court.imageSmall} ${court.imageSmallWidth}w, ${court.image} ${court.imageWidth}w" sizes="(min-width: 75rem) 21.5rem, (min-width: 48rem) calc((100vw - 8rem) / 3), calc(100vw - 5rem)" alt="${court.imageAlt}" width="${court.imageWidth}" height="${court.imageHeight}" loading="lazy">
-        <figcaption>
-          Photo: <a href="${court.imageSource}">${court.imageCredit}</a>
-          (<a href="${court.licenseUrl}">${court.license}</a>)
-        </figcaption>
-      </figure>
-      <div class="court-card-content">
-        <h3>${court.name}</h3>
-        <p><strong>Location:</strong> ${court.location}</p>
-        <p><strong>Access:</strong> ${court.access}</p>
-        <p><strong>Hoop status:</strong> ${court.hoopStatus}</p>
-        <p><strong>Peak times:</strong> ${court.peakTimes}</p>
-      </div>
-    </article>
-  `).join("");
+  courtContainer.innerHTML = courtsArray.map((court) => {
+    const responsiveImageSet = court.imageSmall
+      ? `srcset="${court.imageSmall} ${court.imageSmallWidth}w, ${court.image} ${court.imageWidth}w"`
+      : "";
+
+    return `
+      <article class="court-card">
+        <figure>
+          <img src="${court.image}" ${responsiveImageSet} sizes="(min-width: 75rem) 21.5rem, (min-width: 48rem) calc((100vw - 8rem) / 3), calc(100vw - 5rem)" alt="${court.imageAlt}" width="${court.imageWidth}" height="${court.imageHeight}" loading="lazy">
+          <figcaption>
+            Photo: <a href="${court.imageSource}">${court.imageCredit}</a>
+            (<a href="${court.licenseUrl}">${court.license}</a>)
+          </figcaption>
+        </figure>
+        <div class="court-card-content">
+          <h3>${court.name}</h3>
+          <p><strong>Location:</strong> ${court.location}</p>
+          <p><strong>Access:</strong> ${court.access}</p>
+          <p><strong>Hoop status:</strong> ${court.hoopStatus}</p>
+          <p><strong>Peak times:</strong> ${court.peakTimes}</p>
+        </div>
+      </article>
+    `;
+  }).join("");
 }
 
 function filterCourts(criteria) {
