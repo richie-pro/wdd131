@@ -144,7 +144,26 @@ section {
 }
 
 .feature-grid > section {
+  display: flex;
+  flex-direction: column;
   margin: 0;
+}
+
+.card-action {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.3rem;
+  color: var(--white);
+  background: var(--court-blue);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.card-action:hover {
+  color: var(--white);
+  background: var(--navy);
 }
 
 .court-card {
